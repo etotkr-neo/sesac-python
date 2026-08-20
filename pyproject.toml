@@ -1,0 +1,17 @@
+[project]
+name = "sesacc"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "'etotkr-neo'", email = "'etotkr0001@gmail.com'" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+sesacc = "sesacc:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
